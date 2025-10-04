@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Movie Collection</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      margin: 0;
+      padding: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background-color: rgb(17, 17, 17);
+    }
+
+    .table-container {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 900px;
+      overflow-x: auto;
+      
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 16px;
+    }
+
+    thead {
+      background: #3f72af;
+      color: #fff;
+    }
+
+    thead th {
+      padding: 12px;
+      text-align: left;
+    }
+
+    tbody tr {
+      border-bottom: 1px solid #ddd;
+      transition: background 0.3s;
+    }
+
+    tbody tr:nth-child(even) {
+      background: #f1f5fb;
+    }
+
+    tbody tr:hover {
+      background: #dbe9ff;
+    }
+
+    tbody td {
+      padding: 10px;
+      color: #333;
+    }
+
+    .rating {
+      font-weight: bold;
+      color: #ff9800;
+    }
+  </style>
+</head>
+<body>
+  <div class="table-container">
+    <h1>🎬 My Movie Collection</h1>
+    <table>
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Year</th>
+          <th>Genre</th>
+          <th>Director</th>
+          <th>Rating ⭐</th>
+          <th>My opinion 💬</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>The Avengers</td>
+          <td>2012</td>
+          <td>Action</td>
+          <td>Joss Whedon</td>
+          <td class="rating">8/10</td>
+            <td>A thrilling ensemble of superheroes that delivers on action and humor.</td>
+        </tr>
+        <tr>
+          <td>Avengers: Endgame</td>
+          <td>2019</td>
+          <td>Action</td>
+          <td>Anthony and Joe Russo</td>
+          <td class="rating">9/10</td>
+            <td>An epic conclusion to a decade of storytelling, emotionally powerful and visually stunning.</td>
+        </tr>
+        <tr>
+          <td>Captain America: Civil War</td>
+          <td>2016</td>
+          <td>Adventure</td>
+          <td>Anthony and Joe Russo</td>
+          <td class="rating">7.8/10</td>
+            <td>A complex narrative that explores themes of loyalty and justice, with great action sequences.</td>
+        </tr>
+        <tr>
+          <td>Thor: Ragnarok</td>
+          <td>2017</td>
+          <td>Action</td>
+          <td>Taika Waititi</td>
+          <td class="rating">7.9/10</td>
+            <td>A refreshing take on Thor with a perfect blend of humor, action, and vibrant visuals.</td>
+        </tr>
+        <tr>
+          <td>Doctor Strange in the Multiverse of Madness</td>
+          <td>2022</td>
+          <td>Superhero</td>
+          <td>Sam Raimi</td>
+          <td class="rating">6.9/10</td>
+            <td>A visually spectacular journey through the multiverse, though a bit chaotic at times.</td>
+        </tr>
+        <tr>
+          <td>Black Panther: Wakanda Forever</td>
+          <td>2022</td>
+          <td>Superhero</td>
+          <td>Ryan Coogler</td>
+          <td class="rating">6.8/10</td>
+            <td>A heartfelt tribute to Chadwick Boseman with strong performances and cultural significance.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
